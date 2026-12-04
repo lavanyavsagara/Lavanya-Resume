@@ -1,0 +1,168 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+    padding: 30px;
+    color: #333;
+}
+
+.resume {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 50px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 20px;
+}
+
+.profile h1 {
+    color: #20354c;
+    font-size: 32px;
+    text-align: center;
+}
+
+.profile h3 {
+    font-size: 16px;
+}
+
+header img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+section {
+    margin-top: 15px;
+}
+
+h2 {
+    color: #31556e;
+    font-size: 18px;
+    border-bottom: 2px solid #b5c3cc;
+    padding-bottom: 5px;
+}
+
+h3 {
+    font-size: 15px;
+}
+
+p, li {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 25px;
+    background: #244b67;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16364d;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .resume {
+        padding: 20px;
+    }
+
+    header img {
+        width: 85px;
+        height: 85px;
+    }
+
+    .profile h1 {
+        font-size: 23px;
+    }
+}
+
+@media print {
+    body {
+        padding: 0;
+        background: white;
+    }
+
+    .resume {
+        box-shadow: none;
+        max-width: 100%;
+    }
+
+    button {
+        display: none;
+    }
+}
+/* Dark Mode */
+
+.dark-mode {
+    background: #121826;
+    color: white;
+}
+
+.dark-mode .resume {
+    background: #1e293b;
+    color: white;
+}
+
+.dark-mode h2 {
+    color: #60a5fa;
+}
+
+/* Project Cards */
+
+.project-card {
+    background: #f8fafc;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #ccc;
+}
+
+/* Buttons */
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #244b67;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #367da5;
+}
+
+/* Smooth Animation */
+
+html {
+    scroll-behavior: smooth;
+}
